@@ -1,0 +1,1 @@
+# trilha-tech-energia-2025_v2.0
